@@ -147,7 +147,7 @@ await page.goto('file:///E:/Target_2027_SDET/PlayWright/Resources/app.html');
 //just add after trace:'on-first-retry'
 //add this -->testIdAttribute :'data-pw'
 
-await expect(page.getByTestId('profile-name')).toHaveText('John Doe ');
+await expect(page.getByTestId('profile-name')).toHaveText('John Doew ');
 
 
 })
